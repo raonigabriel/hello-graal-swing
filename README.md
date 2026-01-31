@@ -16,5 +16,4 @@ Released under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2
 ## Disclaimer
 * This code comes with no warranty. Use it at your own risk.
 * I don't like Apple. Fuck off, fan-boys.
-* I don't like left-winged snowflakes. Fuck off, code-covenant. 
-* I will call my branches the old way. Long live **master**, fuck-off renaming.
+* pbbbbbbbbbbbt
